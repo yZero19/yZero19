@@ -1,47 +1,62 @@
-## Olá me chamo VInicius Santos
+# Hi, I'm Vinícius Santos 👋
 
-Estou cursando Técnologia em Analise e Desenvolvimento de Sistemas no terceiro semestre pela __UNINOVE__.
+### Full Stack Developer | Python • Django • PHP • Laravel
 
-## Linguagens de Programação
+I’m a software developer focused on building web applications, backend services and process automation. I have hands-on experience with Python, Django, PHP and SQL, and I enjoy learning new technologies and collaborating on practical solutions.
 
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-plain.svg" alt="HTML" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-plain.svg" alt="CSS" width="40" height="40"/>
+- 🔭 Interested in **Backend and Full Stack Development**
+- 💻 Experience with **Python, Django, PHP, Laravel and SQL**
+- 🌱 Currently expanding my knowledge of **React, TypeScript and AWS**
+- 🤝 I value teamwork, adaptability and continuous learning
+- 📍 São Paulo, Brazil
+
+---
+
+## 🧰 Technologies
+
+**Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,php,laravel,java,spring" alt="Python, Django, PHP, Laravel, Java and Spring" />
 </p>
 
-
-
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,angular,bootstrap" alt="HTML, CSS, JavaScript, TypeScript, React, Angular and Bootstrap" />
 </p>
 
-## Banco De Dados
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-  <!-- Adicione mais logos conforme necessário -->
+**Databases, Cloud & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,oracle,aws,docker,git,github,vscode" alt="PostgreSQL, MySQL, Oracle, AWS, Docker, Git, GitHub and VS Code" />
 </p>
 
-## Projetos Destacados
-- [ZooSups](https://github.com/yZero19/ZooSups2): Site De Vendas De Suplementos Para Atletas
-- [Clinica Cuidar Bem](https://github.com/yZero19/cuidar-bem): Site Pensado Para Um Consultorio Pediatra 
+---
 
+## 🚀 Featured Projects
 
-## Contato
-- Linkedin: [ Perfil Profissional ](https://www.linkedin.com/in/vinicius-santos-1aabb1197/)
-- Email: [ Email Pessoal ](vinicius.santos110vs@gmail.com)
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [ZooSuplementos](https://github.com/yZero19/ZOOSuplementos-main) | E-commerce platform for sports supplements, with product catalog, cart and account features. | PHP, JavaScript, MySQL, Bootstrap |
+| [Cuidar Bem](https://github.com/yZero19/cuidar-bem) | Web application concept for a pediatric clinic and appointment scheduling. | Angular |
+| [Delta Front](https://github.com/yZero19/delta-front) | Frontend prototype for a sales management system. | Angular |
 
-## Estatísticas do GitHub
+---
 
+## 📊 GitHub Stats
 
-<div>
-  <a href="https://github.com/yZero19/github-readme-stats">
-  <img  src="https://github-readme-stats.vercel.app/api/top-langs/?username=yZero19&langs_count=8" alt="Top Langs" />
-  </a> 
-  <br><br>
-  <a href="https://github.com/yZero19/github-readme-stats">
-  <img height= 200 align="center" src="https://github-readme-stats.vercel.app/api?username=yZero19" />
-</a>
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yZero19&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yZero19&layout=compact&hide_border=true" alt="Most used languages" />
+</p>
 
-</div>
+---
+
+## 📫 Connect with me
+
+- **LinkedIn:** [Vinícius Santos](https://www.linkedin.com/in/vinicius-santos-desenvolvedor-fullstack/)
+- **GitHub:** [@yZero19](https://github.com/yZero19)
+
+---
+
+<p align="center">
+  <i>Always learning, building and improving.</i>
+</p>
