@@ -41,15 +41,6 @@ I’m a software developer focused on building web applications, backend service
 
 ---
 
-## 📊 GitHub Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yZero19&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yZero19&layout=compact&hide_border=true" alt="Most used languages" />
-</p>
-
----
-
 ## 📫 Connect with me
 
 - **LinkedIn:** [Vinícius Santos](https://www.linkedin.com/in/vinicius-santos-desenvolvedor-fullstack/)
